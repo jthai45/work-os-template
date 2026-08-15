@@ -1,6 +1,6 @@
 # context/
 
-Durable background about you and how you work. Claude reads everything here at the start of every session, so keep it to things that don't change week to week — this isn't the place for day-to-day status (that's `projects/`).
+Durable background about you and how you work. Claude reads this in full when producing a deliverable or when a request depends on knowing who you are — not on every message — so keep it to things that don't change week to week; this isn't the place for day-to-day status (that's `projects/`).
 
 Baseline (both created during onboarding):
 
